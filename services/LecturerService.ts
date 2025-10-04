@@ -1,4 +1,4 @@
-import { Lecturer } from '@types';
+import { Lecturer } from "@types";
 
 const getAllLecturers = (): Lecturer[] => {
   return hardcodedLecturersData;
@@ -14,25 +14,25 @@ const hardcodedLecturersData = [
   {
     id: 1,
     user: {
-      firstName: 'John',
-      lastName: 'Doe',
-      email: 'john.doe@ucll.be',
-      username: 'johndoe',
-      role: 'lecturer',
+      firstName: "John",
+      lastName: "Doe",
+      email: "john.doe@ucll.be",
+      username: "johndoe",
+      role: "lecturer",
     },
-    expertise: 'Web Development',
+    expertise: "Web Development",
     courses: [
       {
         id: 1,
-        name: 'Web Development',
-        description: 'Learn to build web applications',
+        name: "Web Development",
+        description: "Learn to build web applications",
         phase: 1,
         credits: 6,
       },
       {
         id: 2,
-        name: 'Advanced JavaScript',
-        description: 'Deep dive into JavaScript',
+        name: "Advanced JavaScript",
+        description: "Deep dive into JavaScript",
         phase: 2,
         credits: 6,
       },
@@ -41,25 +41,25 @@ const hardcodedLecturersData = [
   {
     id: 2,
     user: {
-      firstName: 'Jane',
-      lastName: 'Smith',
-      email: 'jane.smith@ucll.be',
-      username: 'janesmith',
-      role: 'lecturer',
+      firstName: "Jane",
+      lastName: "Smith",
+      email: "jane.smith@ucll.be",
+      username: "janesmith",
+      role: "lecturer",
     },
-    expertise: 'Data Science',
+    expertise: "Data Science",
     courses: [
       {
         id: 3,
-        name: 'Data Science 101',
-        description: 'Introduction to Data Science',
+        name: "Data Science 101",
+        description: "Introduction to Data Science",
         phase: 1,
         credits: 6,
       },
       {
         id: 4,
-        name: 'Machine Learning',
-        description: 'Basics of Machine Learning',
+        name: "Machine Learning",
+        description: "Basics of Machine Learning",
         phase: 2,
         credits: 6,
       },

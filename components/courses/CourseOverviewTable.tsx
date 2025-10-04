@@ -1,28 +1,37 @@
-'use client';
+"use client";
 
-import React from 'react';
+import { Lecturer } from "@types";
+import React from "react";
 
-const CourseOverviewTable: React.FC = () => {
+type Props = {
+  lecturer: Lecturer;
+};
+
+const CourseOverviewTable: React.FC<Props> = ({ lecturer }) => {
   return (
     <>
-      <table className="mt-4">
-        <thead>
-          <tr>
-            <th scope="col">Name</th>
-            <th scope="col">Description</th>
-            <th scope="col">Phase</th>
-            <th scope="col">Credits</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>course.name</td>
-            <td>course.description</td>
-            <td>course.phase</td>
-            <td>course.credits</td>
-          </tr>
-        </tbody>
-      </table>
+      {lecturer.courses.length > 0 && (
+        <table className="mt-4">
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Description</th>
+              <th scope="col">Phase</th>
+              <th scope="col">Credits</th>
+            </tr>
+          </thead>
+          <tbody>
+            {lecturer.courses.map((course, index) => (
+              <tr>
+                <td>{course.name}</td>
+                <td>{course.description}</td>
+                <td>{course.phase}</td>
+                <td>{course.credits}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
     </>
   );
 };
